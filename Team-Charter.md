@@ -12,7 +12,7 @@ From Nike, "To Bring Inspiration and innovation to every athlete in the world."
 
 Scoring: To receive full credit on the charter, teams must include a well-written mission statement.
 
-Values
+# Values
 
 A statement of values provide the principles that guide the team to accomplishing the mission.
 
@@ -22,7 +22,7 @@ We value our clients; our products are easy to use for the admissions domain exp
 We value big data.
 Scoring: To receive full credit on the charter, teams must include at least 2 values. All teams must make a statement about their CodingStandards and include a description of CodingStandards used by the team.
 
-Operating Strategies
+# Operating Strategies
 
 An operating strategy is an approach that team is going to take in executing its mission. It marks the path that teams shall take in implementing their vision. Operating strategies should be concrete and measurable. This way, team members know precisely what they need to do and they can determine how successfully they are implementing their vision.
 
@@ -40,7 +40,7 @@ On deadlines: "For all testing session deadlines, the team shall meet on Saturda
 
 Scoring: To receive full credit on the charter, teams should list at least 5 operating goals.
 
-Roles and Responsibilities
+# Roles and Responsibilities
 
 This section describes the key roles supporting the project. Teams may define roles according to the tastes and strengths of the team members. While this section need not outline every single role demanded by the project, teams should choose certain individuals or pairs to lead certain aspects of the project. Here are some example roles, though many others are possible.
 
@@ -54,7 +54,7 @@ Version Control Monitor. Person who has an expertise in git, monitors check-ins 
 
 Scoring: To receive full credit on the charter, teams should list at least 1 role per team member.
 
-Protocols
+# Protocols
 
 This section should describe how the team may handle challenging and unforeseen technical matters or teamwork issues. Protocols may address what the team should do if their code is not working by a testing session or if two team members are not working together in a positive manner.
 
