@@ -35,12 +35,23 @@ _On the master branch:_ The master branch will always have working code with rea
 _On deadlines:_ For all testing deadlines, we will meet on Saturdays during the day to test and debug. Additional meetings will be arranged as needed. We will strive to complete tasks in a timely manner to prevent issues from arising.
 
 # Roles and Responsibilities
+The main roles needed to successfully complete this project are:
+* _Data Steward_: This person is in charge of data scraping, assembling, and cleaning up the data for use by the Visual Stewards.
 
-This section describes the key roles supporting the project. Teams may define roles according to the tastes and strengths of the team members. While this section need not outline every single role demanded by the project, teams should choose certain individuals or pairs to lead certain aspects of the project. Here are some example roles, though many others are possible.
+* _Visual Steward_: 
+
+* _Documentation Czar_:
+
+* _Version Control Monitor_:
+
+
+Each team member has been assigned a main role throughout the course of this project.
+Krismy Alfaro: Data Steward, Architect
+Ashley Rosenberg: Documentation Czar, Visual Steward
+John Lien: Version Control Monitor, Visual Steward
+
 
 Architect. A software project is often the assembly of multiple components and technologies. The architect is the person who talks with the multiple component developers to assure that the components may be successfully integrated. The architect sometimes is in charge of technical integration of parts.
-
-Data Steward. Person who scrapes, assembles, and cleans up all data required by the project.
 
 Documentation Czar. Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct.
 
