@@ -22,21 +22,17 @@ In addition to these values, our team has also created a Coding Standard to help
 
 # Operating Strategies
 
-An operating strategy is an approach that team is going to take in executing its mission. It marks the path that teams shall take in implementing their vision. Operating strategies should be concrete and measurable. This way, team members know precisely what they need to do and they can determine how successfully they are implementing their vision.
+Various operating strategies have been put in place to ensure that our project moves along smoothly. Details for each strategy are as follows:
 
-Here are some examples:
+_On meetings:_ The team plans to meet on Wednesdays at 5:30pm every week. Wednesday meetings will be used to discuss our individual progress, answer any questions, and talk about upcoming deadlines. If it is found that more meeting time is needed, we will schedule additional meeting days on either Monday evenings or during the day on Saturdays. At the end of each meeting, we will each be assigned a job to complete that week. An Intervention Protocol has been put in place in case a team member fails to do their assigned job after 3 attempts and can be read in more detail in the Protocol section below. 
 
-On e-mail and texts. "All team members shall reply to all electronic communications on the matters of the group project within 18 hours."
+_On communication:_ All team members will respond to communication attempts pertaining to the group project within 24 hours. We plan to use Facebook messenger and text message to stay in contact with one another. We will also use these communication methods to update team members on progress made throughout the week.
 
-On meetings and progress. "The team shall meet twice a week, Thursdays at 8 pm and Mondays at 3 pm. Thursday meetings are reserved for technical development. Monday meetings are reserved for status reports and planning. At the end of the Monday meeting, each team member shall make a promise of what will be completed by the next week. If a team member fails to complete a promise two times, the team shall invoke the Intervention Protocol (see below)."
+_On grades:_ The team will strive to receive at least a grade of B or higher on all assignments pertaining to the project.
 
-On grades. "The team shall work to achieve a B or higher on every graded deliverable for the project."
+_On the master branch:_ The master branch will always have working code with reasonable amount of documentation. Rules for merging into the master branch can be seen in the Check-In Protocol within the Protocol section. 
 
-On the master branch: "The team shall reserve the git master branch for the pristine, working code only."
-
-On deadlines: "For all testing session deadlines, the team shall meet on Saturday test and debug."
-
-Scoring: To receive full credit on the charter, teams should list at least 5 operating goals.
+_On deadlines:_ For all testing deadlines, we will meet on Saturdays during the day to test and debug. Additional meetings will be arranged as needed. We will strive to complete tasks in a timely manner to prevent issues from arising.
 
 # Roles and Responsibilities
 
