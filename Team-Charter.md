@@ -1,26 +1,24 @@
-# Mission
+# Mission Statement
 
-The mission statement defines what the team will and will not do. It is the team's reason for existence. It should be presented in terms of how it will serve its team members and its clients.
-
-Good mission statements are powerful, crisp, and easy to connect with. Here are some examples:
-
-From Levi Strauss & Co, "People love our clothes and trust our company. We will market the most appealing and widely worn casual clothing in the world. We will clothe the world."
-
-From IBM, "Operating a safe and secure government."
-
-From Nike, "To Bring Inspiration and innovation to every athlete in the world."
-
-Scoring: To receive full credit on the charter, teams must include a well-written mission statement.
+To create a meaningful and informative visual for crime and justice related statistics.
 
 # Values
+To successfully accomplish our mission, we have created a set of values to adhere to. 
+* We value a visual that clearly displays the data in a format that is easy to understand
+* We value a meaningful visual that allows a viewer to gain some knowledge on crime and justice related statistics that they were previously unaware of
+* We value good documentation to keep our code readable and allow other team members to easily understand the work that has already been done
+*We value good communication between team members and encourage seeking help whenever necessary
 
-A statement of values provide the principles that guide the team to accomplishing the mission.
-
-Our code adheres to carefully-crafted CodingStandards to make it readable and maintainable.
-We value a small, rich feature set.
-We value our clients; our products are easy to use for the admissions domain expert.
-We value big data.
-Scoring: To receive full credit on the charter, teams must include at least 2 values. All teams must make a statement about their CodingStandards and include a description of CodingStandards used by the team.
+In addition to these values, our team has also created a Coding Standard to help unify our code and maximize its readability. We plan to follow this Coding Standard throughout the course of this project and will add any additional rules if necessary. Details of our Coding Standard are listed below:
+* All variable and function declarations should be in camel case
+* All functions must have detailed comments about its functionality and parameters
+* All functions must have comments integrated with the implementation to explain steps that are not easily understood
+* All variables and functions must have reasonable and meaningful names
+* Variables must include a commented description of its use if its not blatantly obvious
+* Code should have proper indentation and formatting to keep readability
+* Commit messages for git should be meaningful and explain the changes that have been made
+* Each member should work in their own separate branches and notify all members when a push is made to master so that everyone else can pull the latest changes
+* Any git merge conflicts and questions regarding the master branch should be discussed with team before any big changes are made.
 
 # Operating Strategies
 
