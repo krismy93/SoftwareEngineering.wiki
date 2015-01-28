@@ -56,6 +56,7 @@ Additional roles will be assigned as needed.
 # Protocols
 
 ***Check-In Protocol***
+
 Before pushing data to the remote git repository's master branch, a team member must:
 Ensure that their current working branch is error free by running appropriate tests.
 Push their current working branch to the git repository.
