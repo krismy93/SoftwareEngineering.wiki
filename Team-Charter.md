@@ -59,11 +59,12 @@ To help with possible issues, we have designed two protocols to follow. These pr
 **Check-In Protocol**
 
 Before pushing data to the remote git repository's master branch, a team member must:
-Ensure that their current working branch is error free by running appropriate tests.
-Push their current working branch to the git repository.
-Have another team member pull that branch and run tests, if they find no errors, continue to step 4. Otherwise, fix the bugs and go back to step 1.
-Locally merge the branch with master and run all tests to ensure no errors are found.
-Once given permission from the VCM, push to the merged master branch.
+
+1. Ensure that their current working branch is error free by running appropriate tests.
+2. Push their current working branch to the git repository.
+3. Have another team member pull that branch and run tests, if they find no errors, continue to step 4. Otherwise, fix the bugs and go back to step 1.
+4. Locally merge the branch with master and run all tests to ensure no errors are found.
+5. Once given permission from the VCM, push to the merged master branch.
 
 **Intervention Protocol:**
 
