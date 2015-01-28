@@ -72,6 +72,6 @@ Our team plans to meet once a week to discuss the expectations regarding the wor
 
 However, if a member fails to keep up with the work assigned and does not fulfill their duties after 3 attempts, we will have a discussion as a team. During this discussion, we will talk about reasons as to why they did not keep up to speed. We will encourage them to seek help from the team sooner and possibly redistribute the workload if one of us is doing more than expected. Pair programming is also an option if it will the team member understand the material better. It is our hope that after one discussion the problem will be resolved.
 
-However, if the problem persists additional action will be required. Our second discussion, would require another meeting and also suggesting additional resources for help such as visiting Dr. Crenshaw’s office hours or the Health Center. 
+If the problem persists additional action will be required. Our second discussion, would require another meeting and also suggesting additional resources for help such as visiting Dr. Crenshaw’s office hours or the Health Center. 
 
 At this point, if both these discussions fail, our team will set up a meeting with Dr. Crenshaw to help resolve the situation.
