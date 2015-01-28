@@ -54,8 +54,9 @@ Each team member has been assigned a main role throughout the course of this pro
 Additional roles will be assigned as needed. 
 
 # Protocols
+To help with possible issues, we have designed two protocols to follow. These protocols are described below.
 
-***Check-In Protocol***
+**Check-In Protocol**
 
 Before pushing data to the remote git repository's master branch, a team member must:
 Ensure that their current working branch is error free by running appropriate tests.
@@ -64,6 +65,12 @@ Have another team member pull that branch and run tests, if they find no errors,
 Locally merge the branch with master and run all tests to ensure no errors are found.
 Once given permission from the VCM, push to the merged master branch.
 
-***Intervention Protocol:***
+**Intervention Protocol:**
 
-Our team plans to meet once a week to discuss the expectations regarding the work for that week. We will work with each other accordingly depending on the situation. However, if a member fails to keep up with the work assigned and does not fulfill their duties after 3 attempts, we will have a discussion as a team. During this discussion, we will talk about reasons as to why they did not keep up to speed. We will encourage them to seek help from the team sooner and possibly redistribute the workload if one of us is doing more than expected. It is our hope that after one discussion the problem will be resolved, however, if the problem persists additional action will be required. Our second discussion, would require an additional meeting and also suggesting additional resources for help such as visiting Dr. Crenshaw’s office hours or pair programming. At this point, if both these discussions fail, our team will set up a meeting with Dr. Crenshaw to help resolve the situation.
+Our team plans to meet once a week to discuss the expectations regarding the work for that week. We will work with each other accordingly depending on the situation. 
+
+However, if a member fails to keep up with the work assigned and does not fulfill their duties after 3 attempts, we will have a discussion as a team. During this discussion, we will talk about reasons as to why they did not keep up to speed. We will encourage them to seek help from the team sooner and possibly redistribute the workload if one of us is doing more than expected. Pair programming is also an option if it will the team member understand the material better. It is our hope that after one discussion the problem will be resolved.
+
+However, if the problem persists additional action will be required. Our second discussion, would require another meeting and also suggesting additional resources for help such as visiting Dr. Crenshaw’s office hours or the Health Center. 
+
+At this point, if both these discussions fail, our team will set up a meeting with Dr. Crenshaw to help resolve the situation.
