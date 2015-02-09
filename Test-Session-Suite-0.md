@@ -18,7 +18,7 @@
 
 **Purpose**: When successful, the user can see that our data has been scraped and formatted in a way that can be used in our project.
 
-**Precondition**: The original data, CrimeStatebyState.csv, can be seen in the zip file downloaded from our github page for reference. A connection to the internet and access to the Google Chrome Browswer will be necessary. 
+**Precondition**: The original data, CrimeStatebyState.csv, can be seen in the zip file downloaded from our github page for reference. A connection to the internet and access to the Google Chrome Browser will be necessary. 
 
 **Steps**: 
 
