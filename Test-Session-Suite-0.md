@@ -23,6 +23,6 @@
 **Steps**: 
 
 1. Open the Google Chrome Browser. 
-1. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=11sUPC9KFGwCXvgsk1sDundkTsXkPbZYHVcA_d90S. The browser should display the newly formatted version of the CrimeStatebyState.csv.
+1. From the browser, visit: https://www.google.com/fusiontables/data?docid=18wYZ9mi78mD0rVNikTqZxvjc9VOGu7GSs1m__Uwk. The browser should display the newly formatted version of the CrimeStatebyState.csv.
 
-**Postcondition**: The browser displays the Google Fusion Table storing the data used for the product.  Affirm that all lines of extra text are gone, such as the description at the bottom of the data. An extra column for State has been added to each data set to directly show which state the data is for. Extra columns not associated with violent crime and robbery are now removed. 
+**Postcondition**: The browser displays the Google Fusion Table storing the data used for the product.  Affirm that all lines of extra text are gone, such as the description at the bottom of the data. An extra column for State has been added to each data set to directly show which state the data is for. Extra columns not associated with murder and robbery are now removed. 
