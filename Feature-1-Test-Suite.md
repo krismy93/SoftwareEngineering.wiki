@@ -6,7 +6,7 @@
 
 1. Visit the github repository for the project: https://github.com/krismy93/SoftwareEngineering.
 1. Click on the button marked "Download zip" located in the bottom right corner of the repository page.
-1. Unzip the file, 'SoftwareEngineering-master.zip' downloaded in the previous step at a location of your choice.  
+1. Unzip the file, 'SoftwareEngineering-master.zip' downloaded in the previous step at a location of your choice.  In the remainder of this test suite, the chosen location shall be referred to as ~. 
 
 ### Tests
 
@@ -22,7 +22,9 @@
 
 **Steps**: 
 
-1. Open the Google Chrome Browser. 
-1. 
+1. The user must go to the the selected location of ~/SoftwareEngineering-master.zip and unzip the folder. 
+1. Next open up Google Chrome Browser. 
+1. Within the unzipped folder, the user must now drag and drop ~/SoftwareEngineering/index.html into the open Chrome Browser. This will display the column chart, dropdown menu, and slider. The user can pick the state of Alabama and move the slider to change the years being visualized in the chart. The data being visualized will be the Murder Rates for a given year.
+1. By hovering over a bar on the chart, a callout box appears, displaying the Year and the exact Murder Rate for that Year.  
 
-**Postcondition**: The browser displays the Google Fusion Table storing the data used for the product.  Affirm that all lines of extra text are gone, such as the description at the bottom of the data. An extra column for State has been added to each data set to directly show which state the data is for. Extra columns not associated with murder and robbery are now removed. 
+**Postcondition**: The user should be able to move the slider to show any year between 1960 and 2012 for the State of Alabama. The Murder Rates for the given State and selected years is the only data shown.  
