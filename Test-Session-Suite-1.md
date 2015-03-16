@@ -20,7 +20,8 @@
 
 **Steps**: 
 
-1. Go to the following link using your Google Chrome browser: http://krismy93.github.io/SoftwareEngineering/
+1. Go to the following link using your Google Chrome browser:
+ http://krismy93.github.io/SoftwareEngineering/
 1. This will display the column chart, dropdown menu, and slider. The state of Alabama will be preselected and its Murder rate will be automatically displayed. The user can move the slider to change the years being visualized in the chart.
 1. By hovering over a bar on the chart, a callout box appears, displaying the Year and the exact Murder Rate for that Year.  
 1. The correctness of the rates being shown for Alabama can be compared to the data set at https://github.com/krismy93/SoftwareEngineering/blob/gh-pages/FormattedData.csv
