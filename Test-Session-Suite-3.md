@@ -22,6 +22,6 @@
 
 1. Go to the following link using your Google Chrome browser:
  http://krismy93.github.io/SoftwareEngineering/
-1. 
+2. 
 
 **Postcondition**: TBD
