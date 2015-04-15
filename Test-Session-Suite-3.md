@@ -10,11 +10,11 @@
 
 **Test Case Number**: J-3-00.
 
-**Author**: TBD
+**Author**: John Lien
 
-**Name**: TBD
+**Name**: Styling
 
-**Purpose**: TBD
+**Purpose**: To show that the website has been styled.
 
 **Precondition**: A connection to the internet and access to the Google Chrome Browser will be necessary.
 
@@ -22,6 +22,6 @@
 
 1. Go to the following link using your Google Chrome browser:
  http://krismy93.github.io/SoftwareEngineering/
-2. 
+2. Affirm that styling has been applied to the webpage.
 
-**Postcondition**: TBD
+**Postcondition**: Styling has been applied to the webpage.
