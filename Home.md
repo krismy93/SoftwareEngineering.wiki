@@ -4,4 +4,5 @@ Team Members:John Lien, Ashley Rosenberg, and Krismy Alfaro
 
 Project Link: http://krismy93.github.io/SoftwareEngineering/
 
-Video Link:
+Video Link: https://youtu.be/VL3zz52JHWs
+
